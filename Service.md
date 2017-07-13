@@ -1,4 +1,4 @@
-# Methods
+# SidebarJSService
 <details>
   <summary>init(options: SidebarConfig): SidebarJS</summary>
   <p>Create a SidebarJS instance and return it. You should never call it.</p>
