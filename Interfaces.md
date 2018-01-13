@@ -11,6 +11,7 @@ interface SidebarConfig {
   nativeSwipe?: boolean;
   nativeSwipeOpen?: boolean;
   position?: string;
+  backdropOpacity?: number;
 }
 ```
 </details>
